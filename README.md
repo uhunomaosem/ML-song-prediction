@@ -1,4 +1,4 @@
-# ML Coursework — Uhunoma Osemwengie
+# ML Coursework - Uhunoma Osemwengie
 
 This repository contains the Jupyter notebook for the machine learning coursework: `Uhunoma_Osemwengie_ML_CW.ipynb`.
 
